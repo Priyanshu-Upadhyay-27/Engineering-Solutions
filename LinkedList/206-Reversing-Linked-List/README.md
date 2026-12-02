@@ -9,7 +9,11 @@ So, if we just reverse the direction of arrows or simply, we just use two variab
 
 ---
 
-**Time Complexity:** O(?)  
-**Space Complexity:** O(?)
+**Time Complexity:** O(N)  
+**Space Complexity:** O(1)
 
 ## Key Learning
+Linked List pointers and how to set them and change according to needs.
+
+## Mistakes
+1. Tried to solve it using 2 pinters inplace but its taking time complexity to O(n^2).
