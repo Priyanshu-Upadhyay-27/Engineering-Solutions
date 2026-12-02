@@ -4,7 +4,7 @@ class Node:
         self.ptr = None
 # Built a Node class to make objects of Node later for the Linked List.
 # In python, every variable is a refrence to an object. 
-# Ex: x = 10, now x points to an object "10" which is present somehere in the memory.
+# Ex: x = 10, now x points to an object "10" which is present somewhere in the memory.
 # Now if y = 10, then y also points to that same "10" with no new creation of 10, unlike cpp.
 
 n1 = Node(10) # node object created with val 10, and n1 variable refrencing to it.
@@ -85,10 +85,10 @@ def delete_node(head, valD): # this function delete a node, from any part of the
         return head.ptr
     
     while curr.ptr is not None: # traversal till end node, not pass through it
-        if curr.ptr.val == valD: # we are on current node and if we found that the next node
+        if curr.ptr.val == valD: # we are on current node and if we found that the next node is to be deleted
             # Each . means "follow this name into the object, and take what is stored there." 
             curr.ptr = curr.ptr.ptr # then we just repoint the arrow of current node to the next to next node
-            curr.ptr.ptr = None # optional: rewiring the the next to next pointing to none, so that pointer doesnt point in our LL
+            curr.ptr.ptr = None # optional: rewiring the the next to pointing to none, so that pointer doesnt point in our LL
             break
         curr = curr.ptr # traversal
     return head
@@ -106,7 +106,7 @@ def reverse_LL(head): # function to reverse linked list, just reversing the arro
     prev = None # using two variables for swapping the direction. 
     nxt = None
     while curr is not None:
-        nxt = curr.ptr # first store the initial pointing from curr to the next node 
+        nxt = curr.ptr # first store the initial pointing(i.e. 2nd node) from curr to the next node 
         curr.ptr = prev # now reassign the initial pointing to None for the first iteration, and later, it contains the previous node or the intial node pointing.
         prev = curr # now just update the prev to current as for the next iter, it will be a previous node
         curr = nxt # since nxt is curr.ptr, therefore now curr moves to the next node.
